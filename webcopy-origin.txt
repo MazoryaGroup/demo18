@@ -1,0 +1,588 @@
+Uri: https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\ajax\libs\webfont\1.6.26\webfont.js
+Content Type: text/javascript
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021693_Review Image (3).jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021693_Review Image (3)-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021693_Review%2520Image%2520(3)-p-500.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021693_Review%20Image%20(3)-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021695_social-card.fefc68e0-p-500.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021695_social-card.fefc68e0-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021695_social-card.fefc68e0-p-800.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021695_social-card.fefc68e0-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021695_social-card.fefc68e0.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021695_social-card.fefc68e0-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216cc_Logo To Use.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216cc_Logo To Use-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216cc_Logo%2520To%2520Use-p-500.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216cc_Logo%20To%20Use-p-500.jpg
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216cc_Logo%2520To%2520Use-p-800.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216cc_Logo%20To%20Use-p-800.jpg
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216d9_Qoute 01.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216d9_Qoute 01.svg
+Content Type: image/svg+xml
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216da_Qoute 02.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216da_Qoute 02.svg
+Content Type: image/svg+xml
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e6_Photo 03.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e6_Photo 03-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e6_Photo%252003-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e6_Photo%2003-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e6_Photo%252003-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e6_Photo%2003-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e6_Photo%252003-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e6_Photo%2003-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e8_Photo 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e8_Photo 02-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e8_Photo%252002-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e8_Photo%2002-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e8_Photo%252002-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e8_Photo%2002-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e8_Photo%252002-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e8_Photo%2002-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b683c068ea491edbb552a_Leaf Image-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b683c068ea491edbb552a_Leaf Image-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b683c068ea491edbb552a_Leaf Image-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b683c068ea491edbb552a_Leaf Image-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b683c068ea491edbb552a_Leaf Image-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b683c068ea491edbb552a_Leaf Image-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b683c068ea491edbb552a_Leaf Image.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b683c068ea491edbb552a_Leaf Image-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a960479a45958303ff6_Simple Feature Image 02-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a960479a45958303ff6_Simple Feature Image 02-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a960479a45958303ff6_Simple Feature Image 02-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a960479a45958303ff6_Simple Feature Image 02-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a960479a45958303ff6_Simple Feature Image 02-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a960479a45958303ff6_Simple Feature Image 02-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a960479a45958303ff6_Simple Feature Image 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a960479a45958303ff6_Simple Feature Image 02-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96501e286c7c6f6e6e_Simple Feature Image 03-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96501e286c7c6f6e6e_Simple Feature Image 03-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96501e286c7c6f6e6e_Simple Feature Image 03-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96501e286c7c6f6e6e_Simple Feature Image 03-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96501e286c7c6f6e6e_Simple Feature Image 03-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96501e286c7c6f6e6e_Simple Feature Image 03-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96501e286c7c6f6e6e_Simple Feature Image 03.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96501e286c7c6f6e6e_Simple Feature Image 03-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96a75a434fc6cf4696_Simple Feature Image 01-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96a75a434fc6cf4696_Simple Feature Image 01-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96a75a434fc6cf4696_Simple Feature Image 01-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96a75a434fc6cf4696_Simple Feature Image 01-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96a75a434fc6cf4696_Simple Feature Image 01-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96a75a434fc6cf4696_Simple Feature Image 01-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6a96a75a434fc6cf4696_Simple Feature Image 01.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96a75a434fc6cf4696_Simple Feature Image 01-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6db2b2c5928f98dadd0f_CTA Image 02-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6db2b2c5928f98dadd0f_CTA Image 02-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6db2b2c5928f98dadd0f_CTA Image 02-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6db2b2c5928f98dadd0f_CTA Image 02-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6db2b2c5928f98dadd0f_CTA Image 02-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6db2b2c5928f98dadd0f_CTA Image 02-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6db2b2c5928f98dadd0f_CTA Image 02-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6db2b2c5928f98dadd0f_CTA Image 02-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6db2b2c5928f98dadd0f_CTA Image 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6db2b2c5928f98dadd0f_CTA Image 02-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6e268edc1b5b7d3a33a9_CTA Image 01-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e268edc1b5b7d3a33a9_CTA Image 01-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6e268edc1b5b7d3a33a9_CTA Image 01-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e268edc1b5b7d3a33a9_CTA Image 01-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6e268edc1b5b7d3a33a9_CTA Image 01-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e268edc1b5b7d3a33a9_CTA Image 01-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6e268edc1b5b7d3a33a9_CTA Image 01-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e268edc1b5b7d3a33a9_CTA Image 01-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b6e268edc1b5b7d3a33a9_CTA Image 01.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e268edc1b5b7d3a33a9_CTA Image 01-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-1080.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-1080.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-1600.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-1600.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-2000.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-2000.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-2600.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-2600.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-3200.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-3200.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-500.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-500.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG-p-800.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-p-800.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG-1.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/css/ovo-savior.webflow.ae35835fe.css
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\css\ovo-savior.webflow.ae35835fe.css
+Content Type: text/css
+
+Uri: https://assets-global.website-files.com/663b6424ca9634c9f702161c/js/webflow.430c90645.js
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\js\webflow.430c90645.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021645_Twitter Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021645_Twitter Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021647_Link Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021647_Link Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f702164d_LinkedIn Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f702164d_LinkedIn Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f702164e_Facebook Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f702164e_Facebook Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021693_Review Image (3).jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021693_Review Image (3).jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f7021695_social-card.fefc68e0.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f7021695_social-card.fefc68e0.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216ad_X Black.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216ad_X Black.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216b2_Shop Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216b2_Shop Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216cc_Logo To Use.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216cc_Logo To Use.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216db_Icon 01.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216db_Icon 01.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216dc_Icon 04.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216dc_Icon 04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216dd_Icon 03.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216dd_Icon 03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e4_Icon 02.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e4_Icon 02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e6_Photo 03.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e6_Photo 03.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e8_Photo 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e8_Photo 02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216e9_Back Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216e9_Back Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216ea_Home Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216ea_Home Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216eb_I Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216eb_I Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216ec_Style Guide Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216ec_Style Guide Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216ed_Loading Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216ed_Loading Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216ee_Flag Icon.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216ee_Flag Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6424ca9634c9f70216f0_Blog Image 05.jpg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6424ca9634c9f70216f0_Blog Image 05.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6526b3e79cdc16894eea_Favicon.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6526b3e79cdc16894eea_Favicon.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b652b805086a8b16f1a26_Webclip.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b652b805086a8b16f1a26_Webclip.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b683c068ea491edbb552a_Leaf Image.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b683c068ea491edbb552a_Leaf Image.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b687c6427a9e3c66cb622_Logo.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b687c6427a9e3c66cb622_Logo.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6a960479a45958303ff6_Simple Feature Image 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a960479a45958303ff6_Simple Feature Image 02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6a96501e286c7c6f6e6e_Simple Feature Image 03.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96501e286c7c6f6e6e_Simple Feature Image 03.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6a96a75a434fc6cf4696_Simple Feature Image 01.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6a96a75a434fc6cf4696_Simple Feature Image 01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6db2b2c5928f98dadd0f_CTA Image 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6db2b2c5928f98dadd0f_CTA Image 02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6e268edc1b5b7d3a33a9_CTA Image 01.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e268edc1b5b7d3a33a9_CTA Image 01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b6e48f9b36a602722f951_Savior Green.svg
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b6e48f9b36a602722f951_Savior Green.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f702161c/663b8a53059204fb9d2777b3_AI Image No BG.png
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f702161c\663b8a53059204fb9d2777b3_AI Image No BG.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163c_milad-fakurian-gJk9y8zKCyo-unsplash.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163d_li-zhang-8atj_eBENI8-unsplash.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163e_kevin-chin-FJkURWqEozM-unsplash.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f702163f_olga-deeva-oZvxlkxqhI0-unsplash.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6424ca9634c9f7021641_milad-fakurian-oU-qoEjNnHM-unsplash.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bc8f6c73bd4de40f71a_Product Image 01-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bc8f6c73bd4de40f71a_Product Image 01-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bc8f6c73bd4de40f71a_Product Image 01-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bc8f6c73bd4de40f71a_Product Image 01-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bc8f6c73bd4de40f71a_Product Image 01-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bc8f6c73bd4de40f71a_Product Image 01-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bc8f6c73bd4de40f71a_Product Image 01-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bc8f6c73bd4de40f71a_Product Image 01-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bc8f6c73bd4de40f71a_Product Image 01.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bc8f6c73bd4de40f71a_Product Image 01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6be0554d351bc8dfbffe_Product Image 02-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6be0554d351bc8dfbffe_Product Image 02-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6be0554d351bc8dfbffe_Product Image 02-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6be0554d351bc8dfbffe_Product Image 02-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6be0554d351bc8dfbffe_Product Image 02-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6be0554d351bc8dfbffe_Product Image 02-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6be0554d351bc8dfbffe_Product Image 02-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6be0554d351bc8dfbffe_Product Image 02-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6be0554d351bc8dfbffe_Product Image 02.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6be0554d351bc8dfbffe_Product Image 02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bee66f4c31d42bc90d0_Product Image 03-p-1080.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bee66f4c31d42bc90d0_Product Image 03-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bee66f4c31d42bc90d0_Product Image 03-p-1600.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bee66f4c31d42bc90d0_Product Image 03-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bee66f4c31d42bc90d0_Product Image 03-p-500.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bee66f4c31d42bc90d0_Product Image 03-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bee66f4c31d42bc90d0_Product Image 03-p-800.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bee66f4c31d42bc90d0_Product Image 03-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/663b6424ca9634c9f7021636/663b6bee66f4c31d42bc90d0_Product Image 03.webp
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\663b6424ca9634c9f7021636\663b6bee66f4c31d42bc90d0_Product Image 03.webp
+Content Type: image/webp
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=663b6424ca9634c9f702161c
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+
+Uri: https://ovo-savior.webflow.io/
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\index.htm
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/blog
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\blog.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/category/moisturizers
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\category\moisturizers.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/category/sunscreen
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\category\sunscreen.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/checkout
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\checkout.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/post/how-to-write-content-about-your-photographs
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\post\how-to-write-content-about-your-photographs.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/post/mastering-time-management-tips-for-boosting-your-productivity
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\post\mastering-time-management-tips-for-boosting-your-productivity.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/post/the-art-of-task-prioritization-a-guide-to-getting-more-done
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\post\the-art-of-task-prioritization-a-guide-to-getting-more-done.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/post/the-unseen-of-spending-three-years-at-pixelgrade
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\post\the-unseen-of-spending-three-years-at-pixelgrade.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/post/travelling-as-a-way-of-self-discovery-and-progress
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\post\travelling-as-a-way-of-self-discovery-and-progress.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/product/moisturizer
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\product\moisturizer.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/product/serum
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\product\serum.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/product/toner
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\product\toner.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/shop
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\shop.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/template/change-log
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\template\change-log.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/template/instructions
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\template\instructions.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/template/licensing
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\template\licensing.html
+Content Type: text/html
+
+Uri: https://ovo-savior.webflow.io/template/style-guide
+File Name: C:\Downloaded Web Sites\ovo-savior.webflow.io\template\style-guide.html
+Content Type: text/html
+
